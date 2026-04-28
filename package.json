@@ -1,0 +1,25 @@
+{
+  "name": "225261772_dsw02a1_lab6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hlaks-debug/225261772_DSW02A1_Lab6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hlaks-debug/225261772_DSW02A1_Lab6/issues"
+  },
+  "homepage": "https://github.com/hlaks-debug/225261772_DSW02A1_Lab6#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1"
+  }
+}

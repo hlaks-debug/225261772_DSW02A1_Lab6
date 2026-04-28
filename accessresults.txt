@@ -1,0 +1,62 @@
+Successful: username, **********, 012345678910
+Successful: username, **********, 012345678910
+Successful: usernamo, **********, 012345678910
+Successful: hlaks, ***********, 109876543210
+Access Denied: 45678, *******, 00000
+Access Denied: 45678, *******, 00000
+Access Denied: 45678, *******, 00000
+Access Denied: 45678, *******, 00000
+Successful: username, **********, 123456789101
+Successful: username, **********, 123456789101
+Successful: username, **********, 111222333444
+Access Denied: username, **********, 1112223334447
+Access Denied: username, *********, 111222333444
+Access Denied: , **********, 111222333444
+Access Denied: 2345, **********, 111222333444
+Access Denied: 2345, **********, 111222333444
+Access Denied: 2345, **********, 111222333444
+Access Denied: username, **********, 111222333444
+Successful: username, **********, 111222333444
+Access Denied: username, **********, 111.222333444
+Access Denied: username, **********, 111*222333444
+Successful: username, **********, 012345678910
+Access Denied: username, **********, 1098:765:43210
+Successful: username, **********, 109876543210
+Access Denied: username, **********, 109:876543210
+Access Denied: username, **********, 109/876/543/210
+Access Denied: username, **********, 109/876/543/210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098:765:43:210
+Access Denied: username, **********, 1098:765:43:210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098&765:43210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 1098#765#43210
+Successful: username, **********, 109876543210
+Successful: username, **********, 109876543210
+Successful: username, **********, 109876543210
+Successful: username, **********, 109876543210
+Successful: username, **********, 109876543210
+Access Denied: username, *********, Invalid ID
+Successful: username, **********, 109876543210
+Successful: username, **********, 109876543210
+Access Denied: username, **********, 1098:765:43210
+Access Denied: username, **********, 109876543210
+Access Denied: username, **********, 109876543210
+Successful: username, **********, 012345678910
+Access Denied: username, *********, 012345678910
+Access Denied: username, *********, 012345678910
+Access Denied: usernam, *********, 012345678910
+Access Denied: 12345, **********, 012345678910
+Access Denied: 12345, *********, 012345678910
+Access Denied: username, **********, 012345678910
+Access Denied: username, **********, 012345678910
+Successful: hlaks, **********, 012345678910
+Successful: hlaks, **********, 012345678910
+Access Denied: hlaks, **********, 012345678910
+Access Denied: hlaks, **********, 012345678910
